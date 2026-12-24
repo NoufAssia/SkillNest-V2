@@ -1,3 +1,5 @@
+SET NAMES utf8mb4;
+
 USE skillnest
 
 INSERT INTO categories (nom) VALUES
