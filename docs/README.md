@@ -1,4 +1,4 @@
-![alt text](image-7.png)
+![alt text](ERD.png)
 ![alt text](image.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
