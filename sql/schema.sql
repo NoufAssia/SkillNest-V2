@@ -24,7 +24,7 @@ CREATE TABLE courses (
     duree_heures INT NOT NULL CHECK( duree_heures > 0),
     prix DECIMAL(8,2) NOT NULL DEFAULT 0 CHECK ( prix >= 0),
     note DECIMAL(2,1) NULL CHECK(note BETWEEN 0 AND 5),
-    inscrits INT NOT NULL DEFAULT 0 CHECK ( inscrits >= 0),
+    students_count INT NOT NULL DEFAULT 0 CHECK ( inscrits >= 0),
     etat ENUM('publie', 'brouillon') NOT NULL DEFAULT 'brouillon',
     date_publication DATE NULL,
     category_id INT NOT NULL,
@@ -35,3 +35,10 @@ CREATE TABLE courses (
     ON DELETE RESTRICT
     ON UPDATE CASCADE
 );
+
+CREATE TABLE users (
+    id_users INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    
+)
